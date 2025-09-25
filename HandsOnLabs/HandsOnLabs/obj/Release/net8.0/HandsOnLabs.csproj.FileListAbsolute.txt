@@ -1,0 +1,14 @@
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\bin\Release\net8.0\HandsOnLabs.exe
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\bin\Release\net8.0\HandsOnLabs.deps.json
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\bin\Release\net8.0\HandsOnLabs.runtimeconfig.json
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\bin\Release\net8.0\HandsOnLabs.dll
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\bin\Release\net8.0\HandsOnLabs.pdb
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.AssemblyInfoInputs.cache
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.AssemblyInfo.cs
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.csproj.CoreCompileInputs.cache
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.dll
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\refint\HandsOnLabs.dll
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.pdb
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\HandsOnLabs.genruntimeconfig.cache
+C:\Users\sagar\source\repos\HandsOnLabs\HandsOnLabs\obj\Release\net8.0\ref\HandsOnLabs.dll

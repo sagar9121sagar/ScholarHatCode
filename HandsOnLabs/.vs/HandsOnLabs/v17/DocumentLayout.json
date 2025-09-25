@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\fibonacci series.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\fibonacci series.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\least_common_factor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\least_common_factor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\highest common factor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\highest common factor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\factorial of a number.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\factorial of a number.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\numberisevenorodd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\numberisevenorodd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\characterisalphabetornot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\characterisalphabetornot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\number is positive or negative.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\number is positive or negative.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\leapyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\leapyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\statementsandloops\\alphabetisvowelorconsonant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\statementsandloops\\alphabetisvowelorconsonant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\gettingstarted\\swapnumwith3variable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\gettingstarted\\swapnumwith3variable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\gettingstarted\\sumofallnumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\gettingstarted\\sumofallnumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|c:\\users\\sagar\\source\\repos\\handsonlabs\\handsonlabs\\gettingstarted\\area of square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E07A3A-08A5-4752-B94D-B542686B1C3E}|HandsOnLabs\\HandsOnLabs.csproj|solutionrelative:handsonlabs\\gettingstarted\\area of square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Least_Common_Factor.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Least_Common_Factor.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\Least_Common_Factor.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Least_Common_Factor.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\Least_Common_Factor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:49:46.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Highest Common Factor.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Highest Common Factor.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\Highest Common Factor.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Highest Common Factor.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\Highest Common Factor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:30:57.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SwapNumWith3Variable.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\GettingStarted\\SwapNumWith3Variable.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\GettingStarted\\SwapNumWith3Variable.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\GettingStarted\\SwapNumWith3Variable.cs",
+              "RelativeToolTip": "HandsOnLabs\\GettingStarted\\SwapNumWith3Variable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:39:03.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\Program.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\Program.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\Program.cs",
+              "RelativeToolTip": "HandsOnLabs\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvygAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:25:22.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CharacterIsAlphabetOrNot.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\CharacterIsAlphabetOrNot.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\CharacterIsAlphabetOrNot.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\CharacterIsAlphabetOrNot.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\CharacterIsAlphabetOrNot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:12:49.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NumberIsEvenorOdd.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\NumberIsEvenorOdd.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\NumberIsEvenorOdd.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\NumberIsEvenorOdd.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\NumberIsEvenorOdd.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T07:51:48.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Fibonacci Series.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Fibonacci Series.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\Fibonacci Series.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Fibonacci Series.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\Fibonacci Series.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T15:55:09.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Factorial of a Number.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Factorial of a Number.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\Factorial of a Number.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Factorial of a Number.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\Factorial of a Number.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T16:40:52.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SumOfAllNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\GettingStarted\\SumOfAllNumbers.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\GettingStarted\\SumOfAllNumbers.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\GettingStarted\\SumOfAllNumbers.cs",
+              "RelativeToolTip": "HandsOnLabs\\GettingStarted\\SumOfAllNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:55:29.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Leapyear.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Leapyear.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\Leapyear.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Leapyear.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\Leapyear.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA3wBAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T09:22:27.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AlphabetIsVowelorConsonant.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\AlphabetIsVowelorConsonant.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\AlphabetIsVowelorConsonant.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\AlphabetIsVowelorConsonant.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\AlphabetIsVowelorConsonant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T09:38:28.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Number Is Positive or Negative.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Number Is Positive or Negative.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\StatementsAndLoops\\Number Is Positive or Negative.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\StatementsAndLoops\\Number Is Positive or Negative.cs",
+              "RelativeToolTip": "HandsOnLabs\\StatementsAndLoops\\Number Is Positive or Negative.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T08:14:24.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Area of Square.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\GettingStarted\\Area of Square.cs",
+              "RelativeDocumentMoniker": "HandsOnLabs\\GettingStarted\\Area of Square.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\HandsOnLabs\\HandsOnLabs\\GettingStarted\\Area of Square.cs",
+              "RelativeToolTip": "HandsOnLabs\\GettingStarted\\Area of Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:26:24.869Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

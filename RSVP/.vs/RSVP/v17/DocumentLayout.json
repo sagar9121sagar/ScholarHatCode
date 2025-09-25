@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sagar\\source\\repos\\RSVP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|c:\\users\\sagar\\source\\repos\\rsvp\\rsvp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|solutionrelative:rsvp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|c:\\users\\sagar\\source\\repos\\rsvp\\rsvp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|solutionrelative:rsvp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|c:\\users\\sagar\\source\\repos\\rsvp\\rsvp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|solutionrelative:rsvp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|c:\\users\\sagar\\source\\repos\\rsvp\\rsvp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79F7574-7192-49E1-B1A7-7A0DA103DD1E}|RSVP\\RSVP.csproj|solutionrelative:rsvp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RSVP\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RSVP\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T08:59:55.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RSVP\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\appsettings.Development.json",
+              "RelativeToolTip": "RSVP\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T08:58:59.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\appsettings.json",
+              "RelativeDocumentMoniker": "RSVP\\appsettings.json",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\appsettings.json",
+              "RelativeToolTip": "RSVP\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T08:58:56.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\Program.cs",
+              "RelativeDocumentMoniker": "RSVP\\Program.cs",
+              "ToolTip": "C:\\Users\\sagar\\source\\repos\\RSVP\\RSVP\\Program.cs",
+              "RelativeToolTip": "RSVP\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T07:55:19.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
